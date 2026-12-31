@@ -24,7 +24,7 @@ MIN_SLEEP_MINUTES = 5
 # Optional daily wake time as (hour, minute) in 24-hour local time, using
 # UTC_OFFSET_HOURS and DST_RULE below. Set to None to follow the frame's
 # "Panel refresh" interval instead.
-DAILY_UPDATE_TIME = (23, 30)
+DAILY_UPDATE_TIME = (2, 00)
 # Standard-time offset from UTC in hours (e.g. -8 for US Pacific / PST,
 # -5 for US Eastern / EST, 0 for UTC, 5.5 for IST).
 UTC_OFFSET_HOURS = -8
